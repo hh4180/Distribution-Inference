@@ -1,0 +1,47 @@
+__pycache__
+
+# configuration folders
+.vscode
+.idea
+
+# dataset folders
+data/cifar10
+data/cifar100
+data/mnist
+data/emnist
+data/fmnist
+data/femnist/data
+data/medmnistS
+data/medmnistA
+data/medmnistC
+data/covid19
+data/celeba
+data/synthetic
+data/svhn
+data/usps
+data/tiny_imagenet
+data/cinic10
+data/fer2013
+data/svhn
+data/imdb
+data/gtsrb
+data/stl10
+data/agnews
+data/food101
+data/FashionMNIST
+data/MNIST
+result/
+
+
+
+# generated files
+logs
+models
+*.json
+*.pt
+*.npy
+*.pkl
+*.zip
+*.tar.gz
+*.ipynb
+*.txt
